@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><Ramsay High></G> | Restaurant Management</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">RH</div>
+                <div>
+                    <h1>Ramsay High</h1>
+                    <p>RESTAURANT MANAGEMENT</p>
+                </div>
+            </div>
+
+            <div class="sidebar-label">MAIN MENU</div>
+
+            <nav id="navigation">
+                <button class="nav-button active" data-page="dashboard">◈ Dashboard</button>
+                <button class="nav-button" data-page="menu">♨ Menu Management</button>
+                <button class="nav-button" data-page="orders">▤ Orders</button>
+                <button class="nav-button" data-page="tables">▦ Tables</button>
+                <button class="nav-button" data-page="staff">♙ Staff</button>
+                <button class="nav-button" data-page="inventory">◫ Inventory</button>
+                <button class="nav-button" data-page="reports">▥ Reports</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="status-dot"></div>
+                <span>System operational</span>
+                <small>LOCAL DEMO MODE</small>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">RESTAURANT OPERATIONS</p>
+                    <h2 id="page-title">Dashboard</h2>
+                </div>
+
+                <div class="topbar-right">
+                    <div class="date-display" id="current-date"></div>
+                    <div class="user-avatar">AD</div>
+                    <div class="user-info">
+                        <strong>Administrator</strong>
+                        <small>Restaurant Manager</small>
+                    </div>
+                </div>
+            </header>
+
+            <div id="content" class="content">
+                <!-- JavaScript renders the selected page here -->
+            </div>
+
+            <footer>
+                THE GOLDEN FORK <span>•</span> RESTAURANT MANAGEMENT SIMULATOR
+            </footer>
+
+        </main>
+
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
